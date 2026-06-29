@@ -70,10 +70,6 @@ android.minapi = 21
 # (int) Android NDK API
 android.ndk=25b
 
-android.release_keystore = my-release-key.keystore
-android.release_keyalias = Sahil
-android.release_keystore_password = pass@123
-
 android.build_tools_version = 33.0.2
 
 # (bool) Use --private data storage (database inside app folder)
